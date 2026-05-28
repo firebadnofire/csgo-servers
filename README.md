@@ -12,7 +12,8 @@ CS:GO may be officially discontinued, but community servers still work through t
 
 | Flag            | Meaning                                          |
 | --------------- | ------------------------------------------------ |
-| `Vanilla`       | Mostly stock gameplay                            |
+| `Vanilla`       | Stock gameplay                                   |
+| `PUG`           | Organized 5v5 matches focused on competitive play|
 | `Light Mods`    | Small QoL plugins only                           |
 | `Inventory`     | Custom knives/gloves/skins                       |
 | `Ranked`        | Custom rank or XP system                         |
@@ -25,13 +26,11 @@ CS:GO may be officially discontinued, but community servers still work through t
 
 # Servers
 
-# Servers
-
-| Name             | Region     | Modes               | Notes                         | Flags                           | Join                                     |
-| ---------------- | ---------- | ------------------- | ----------------------------- | ------------------------------- | ---------------------------------------- |
-| Example Classic  | US East    | Competitive         | Close to old matchmaking feel | `Vanilla`, `Inventory`          | [Join](steam://connect/1.2.3.4:27015)    |
-| OldSchool GO     | EU West    | Competitive, Casual | Light admin plugins and ranks | `Light Mods`, `Ranked`          | [Join](steam://connect/5.6.7.8:27015)    |
-| Suspicious Arena | US Central | Competitive         | Reports of fake player counts | `Ping Spoofing`, `Fake Players` | [Join](steam://connect/9.10.11.12:27015) |
+| Name             | Region     | Modes               | Website             | Notes                         | Flags                           | IP                    |
+| ---------------- | ---------- | ------------------- | ------------------- | ----------------------------- | ------------------------------- | --------------------- |
+| Optix-9          | LATAM      | Competitive         | https://optix9.xyz/ | Primarily Spanish speaking, has multiple servers   | `PUG`, `Inventory`              | `74.91.112.224:27225` |
+| OldSchool GO     | EU West    | Competitive, Casual | https://example.com | Light admin plugins and ranks | `Light Mods`, `Ranked`          | `000.000.000.000`     |
+| Suspicious Arena | US Central | Competitive         | https://example.com | Reports of fake player counts | `Ping Spoofing`, `Fake Players` | `000.000.000.000`     |
 
 ---
 
@@ -42,6 +41,7 @@ Open a PR or issue with:
 ```txt
 Name:
 IP:
+Website:
 Region:
 Modes:
 Notes:
@@ -51,14 +51,36 @@ Flags:
 Only submit servers that:
 
 * Support the legacy CS:GO client
-* Have active players
+* Have an active player base (must be active during the day in its respective region)
 * Are focused on normal gameplay
-* Are not HVH or movement-only servers
+* Are not HVH or movement servers
+
+You may submit multiple servers, seperated as such:
+
+```txt
+Name:
+IP:
+Website:
+Region:
+Modes:
+Notes:
+Flags:
+
+--- 
+
+Name:
+IP:
+Website:
+Region:
+Modes:
+Notes:
+Flags:
+```
 
 ---
 
 ## Installing CS:GO
 
-CS:GO can still be installed directly through [Steam](https://store.steampowered.com/app/4465480/CounterStrike_Global_Offensive/) using this link:
+CS:GO can still be installed directly through Steam using the store page:
 
-https://store.steampowered.com/app/4465480/CounterStrike_Global_Offensive
+https://store.steampowered.com/app/4465480/CounterStrike_Global_Offensive/
