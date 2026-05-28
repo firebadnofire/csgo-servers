@@ -26,11 +26,9 @@ CS:GO may be officially discontinued, but community servers still work through t
 
 # Servers
 
-| Name             | Region     | Modes               | Website             | Notes                         | Flags                           | IP                    |
-| ---------------- | ---------- | ------------------- | ------------------- | ----------------------------- | ------------------------------- | --------------------- |
-| Optix-9          | LATAM      | Competitive         | https://optix9.xyz/ | Primarily Spanish speaking, has multiple servers   | `PUG`, `Inventory`              | `74.91.112.224:27225` |
-| OldSchool GO     | EU West    | Competitive, Casual | https://example.com | Light admin plugins and ranks | `Light Mods`, `Ranked`          | `000.000.000.000`     |
-| Suspicious Arena | US Central | Competitive         | https://example.com | Reports of fake player counts | `Ping Spoofing`, `Fake Players` | `000.000.000.000`     |
+| Name             | Region     | Modes               | Website             | Notes                                                      | Flags                           | IP                    |
+| ---------------- | ---------- | ------------------- | ------------------- | ---------------------------------------------------------- | ------------------------------- | --------------------- |
+| Optix-9          | LATAM      | Competitive         | https://optix9.xyz/ | Primarily Spanish speaking, has multiple servers           | `PUG`, `Inventory`              | `74.91.112.224:27225` |
 
 ---
 
